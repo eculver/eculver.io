@@ -14,7 +14,7 @@ django-devserver==0.1.7
 django-extensions==0.6
 django-haystack==1.1.0
 django-mptt==0.4.2
-django-piston==0.2.2
+django-piston==0.2.2.1
 django-tagging==0.3.1
 docutils==0.7
 dotcloud==0.3.1
