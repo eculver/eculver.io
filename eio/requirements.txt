@@ -24,7 +24,7 @@ googlecl==0.9.13
 guppy==0.1.9
 httplib2==0.7.1
 ipaddr==2.1.9
-oauth2==1.5.170
+oauth2==1.9.0.post1
 pyparsing==1.5.5
 pysolr==2.0.13
 python-dateutil==2.0
